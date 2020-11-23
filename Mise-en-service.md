@@ -25,19 +25,19 @@
     <tbody>
         <tr>
             <th>Langue</th>
-            <th rowspan="2">Francais</th>
+            <th colspan="2">Francais</th>
         </tr>
         <tr>
             <th>Clavier</th>
-            <th rowspan="2">FR Suisse</th>
+            <th colspan="2">FR Suisse</th>
         </tr>
         <tr>
             <th>Utilisateur</th>
-            <th rowspan="2">Administrateur</th>
+            <th colspan="2">Administrateur</th>
         </tr>
         <tr>
             <th>Mot de passe</th>
-            <th rowspan="2">Pa$$w0rd</th>
+            <th colspan="2">Pa$$w0rd</th>
         </tr>
     </tbody>
 </table>
