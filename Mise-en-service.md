@@ -78,3 +78,50 @@
         </tr>
     </tbody>
 </table>
+## Configuration des serveurs
+<table>
+    <thead>
+        <tr>
+            <th>Serveur</th>
+            <th>SRV031</th>
+            <th>SRV032</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>IP</th>
+            <td>192.168.3.21</td>
+            <td>192.168.3.22</td>
+        </tr>
+        <tr>
+            <th>Mask de réseau</th>
+            <td colspan="2">255.255.255.0</td>
+        </tr>
+        <tr>
+            <th>Passerelle par défaut</th>
+            <td colspan="2">192.168.3.1</td>
+        </tr>
+        <tr>
+            <th>DNS1</th>
+            <td colspan="2">192.168.3.21</td>
+        </tr>
+        <tr>
+            <th>DNS2</th>
+            <td colspan="2">192.168.3.22</td>
+        </tr>
+        <tr>
+            <th>Suffixe DNS</th>
+            <td colspan="2">Sys03.local</td>
+        </tr>
+    </tbody>
+</table>
+Désactivation des intérfaces ethernet secondaires
+## Installation des drivers manquants
+* cp031155.exe : HPE Broadcom NX 1GB driver
+* MSUSetup_v4.1.0.2031 : Marvell driver
+* AMD_chipset_driver_WS2016_W10 : AMD drivers
+
+Reduction de la partition C: à 100GB
+## Installation des DHCP
+
+## Installation de l'AD DS
