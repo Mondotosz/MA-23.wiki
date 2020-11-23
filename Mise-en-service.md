@@ -1,18 +1,55 @@
 # Documentation de mise en service pour MA-23
 ## Labelisation des disques
-| Disques| Nom |
-| - | - |
-| 1 | A03G-1 |
-| 2 | A03G-2 |
-| 3 | A03D-1 |
-| 4 | A03D-2 |
+<table>
+    <thead>
+        <tr>
+            <th>Disque</th>
+            <th>Nom</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>A03G-1</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>A03G-2</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>A03D-1</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>A03D-2</td>
+        </tr>
+    </tbody>
+</table>
 ## Configuration RAID Hardware
 * Effacement des anciens RAID
 * Creation des nouveaux RAID en RAID 1
-| RAID | Disque 1 | Disque 2 |
-| - | - | - |
-| A03G | A03G-1 | A03G-2 |
-| A03D | A03D-1 | A03D-2 |
+<table>
+    <thead>
+        <tr>
+            <th>RAID</th>
+            <th>Disque 1</th>
+            <th>Disque 2</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>A03G</td>
+            <td>A03G-1</td>
+            <td>A03G-2</td>
+        </tr>
+        <tr>
+            <td>A03D</td>
+            <td>A03D-1</td>
+            <td>A03D-2</td>
+        </tr>
+    </tbody>
+</table>
 ## Installation des servers sous windows server 2016
 <table>
     <thead>
@@ -24,20 +61,20 @@
     </thead>
     <tbody>
         <tr>
-            <th>Langue</th>
-            <th colspan="2">Francais</th>
+            <td>Langue</td>
+            <td colspan="2">Francais</td>
         </tr>
         <tr>
-            <th>Clavier</th>
-            <th colspan="2">FR Suisse</th>
+            <td>Clavier</td>
+            <td colspan="2">FR Suisse</td>
         </tr>
         <tr>
-            <th>Utilisateur</th>
-            <th colspan="2">Administrateur</th>
+            <td>Utilisateur</td>
+            <td colspan="2">Administrateur</td>
         </tr>
         <tr>
-            <th>Mot de passe</th>
-            <th colspan="2">Pa$$w0rd</th>
+            <td>Mot de passe</td>
+            <td colspan="2">Pa$$w0rd</td>
         </tr>
     </tbody>
 </table>
