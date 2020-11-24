@@ -26,6 +26,7 @@
         </tr>
     </tbody>
 </table>
+
 ## Configuration RAID Hardware
 * Effacement des anciens RAID
 * Creation des nouveaux RAID en RAID 1
@@ -50,6 +51,7 @@
         </tr>
     </tbody>
 </table>
+
 ## Installation des servers sous windows server 2016
 <table>
     <thead>
@@ -78,6 +80,7 @@
         </tr>
     </tbody>
 </table>
+
 ## Configuration des serveurs
 <table>
     <thead>
@@ -115,6 +118,7 @@
         </tr>
     </tbody>
 </table>
+
 Désactivation des intérfaces ethernet secondaires
 ## Installation des drivers manquants
 * cp031155.exe : HPE Broadcom NX 1GB driver
