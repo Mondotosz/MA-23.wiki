@@ -96,7 +96,7 @@
             <td>Jurg Hafeli</td>
         </tr>
         <tr>
-            <td colspan="3">dl_Vente</td>
+            <td rowspan="3">dl_Vente</td>
             <td>Roland Durring</td>
         </tr>
         <tr>
