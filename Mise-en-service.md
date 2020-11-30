@@ -121,11 +121,53 @@
 
 Désactivation des intérfaces ethernet secondaires
 ## Installation des drivers manquants
-* cp031155.exe : HPE Broadcom NX 1GB driver
-* MSUSetup_v4.1.0.2031 : Marvell driver
-* AMD_chipset_driver_WS2016_W10 : AMD drivers
+[Support Hewlett Packard Enterprise ProLiant MicroServer Gen10](https://support.hpe.com/hpesc/public/km/product/1009955119/hpe-proliant-microserver-gen10-models?ismnp=0&l5oid=1009955118#t=DriversandSoftware&sort=relevancy&layout=table&numberOfResults=25&f:@kmswsoftwaretypekey=[swt8000093,swt8000113]&f:@contenttype=[Software]&f:@kmswtargetproductbaseenvironmentlatest=[1009955119_Microsoft]&f:@kmswtargetproductenvironmentlatest=[1009955119_Microsoft%20Windows%20Server%202016])
+* [cp031155.exe : HPE Broadcom NX 1GB driver](https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c57fce6a475a40f78bcf6d9851&swEnvOid=4231)
+* [MSUSetup_v4.1.0.2031 : Marvell driver](https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_32cf817ed73a450a998a6ffb0b&swEnvOid=4231)
+* [AMD_chipset_driver_WS2016_W10 : AMD drivers](https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_2e6274e362eb4e3991bf592759&swEnvOid=4231)
 
 Reduction de la partition C: à 100GB
 ## Installation des DHCP
+<table>
+    <thead>
+        <tr>
+            <th></th>
+            <th>SRV031</th>
+            <th>SRV032</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td></td>
+            <td colspan="2">Ajout du role DHCP</td>
+        </tr>
+        <tr>
+            <td></td>
+            <td colspan="2">Création du groupe et utilisateur "admin DHCP"</td>
+        </tr>
+        <tr>
+            <td></td>
+            <td colspan="2">Création des étendues</td>
+        </tr>
+        <tr>
+            <td>Début</td>
+            <td>192.168.3.40</td>
+            <td>192.168.3.100</td>
+        </tr>
+        <tr>
+            <td>Fin</td>
+            <td>192.168.3.99</td>
+            <td>192.168.3.159</td>
+        </tr>
+        <tr>
+            <td>Routeur</td>
+            <td colspan="2">192.168.3.1</td>
+        </tr>
+        <tr>
+            <td>Suffixe DNS</td>
+            <td colspan="2">Sys03.local</td>
+        </tr>
+    <tbody>
+</table>
 
 ## Installation de l'AD DS
