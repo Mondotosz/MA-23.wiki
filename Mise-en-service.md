@@ -171,3 +171,18 @@ Reduction de la partition C: à 100GB
 </table>
 
 ## Installation de l'AD DS
+1. SRV031
+    * Nouvelle forêt : Sys03.local
+    * Mot de passe de restoration : Pa$$w0rd
+    * NetBIOS : SYS03
+2. SRV032
+    * Domaine existant : Sys03.local
+    * mot de passe de restoration : Pa$$w0rd
+3. Autorisation des DHCP dans l'AD
+4. Création des Unités d'Organisation selon l'arborescence
+5. Création des groupes dans les bon UO
+6. Création des utilisateurs dans les bons UO
+    * Nomenclature = prenom.nom@sys03.local
+    * Mots de passes = Pa$$w0rd
+    * Pas d'expiration
+    * Ajout des utilisateurs dans les groupes appropriés
