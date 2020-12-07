@@ -63,24 +63,15 @@
             <td>Valerie Vincent</td>
         </tr>
         <tr>
-            <td rowspan="4">dl_Finance</td>
+            <td>dl_Finance</td>
             <td>Blaise Simon</td>
-        </tr>
-        <tr>
-            <td>Anne Blaser</td>
-        </tr>
-        <tr>
-            <td>Isabelle Crausaz</td>
-        </tr>
-        <tr>
-            <td>AdminIT03</td>
         </tr>
         <tr>
             <td>dl_BackOffice</td>
             <td>Anne Blaser</td>
         </tr>
         <tr>
-            <td>dl_Compatibilite</td>
+            <td>dl_Comptabilite</td>
             <td>Isabelle Crausaz</td>
         </tr>
         <tr>
@@ -97,13 +88,13 @@
         </tr>
         <tr>
             <td rowspan="3">dl_Vente</td>
-            <td>Roland Durring</td>
+            <td>dl_Industrie</td>
         </tr>
         <tr>
-            <td>Marcel Wachter</td>
+            <td>dl_SuisseAllemanique</td>
         </tr>
         <tr>
-            <td>Jacques Yerly</td>
+            <td>dl_SuisseLatine</td>
         </tr>
         <tr>
             <td>dl_Industrie</td>
@@ -116,6 +107,398 @@
         <tr>
             <td>dl_SuisseLatine</td>
             <td>Jacques Yerly</td>
+        </tr>
+    </tbody>
+</table>
+
+## Structure de dossiers de partages
+* SRV031
+    * D:\ (DATA)
+        * Profils
+        * Services
+            * Approvisionnement
+            * Back-Office
+            * Compatibilite
+            * Developpement
+            * DirectionGenerale
+            * Informatique
+            * Logistique
+            * Production
+            * RessourcesHumaines
+            * Vente
+                * Industrie
+                * SuisseAllemanique
+                * SuisseLatine
+        * Utilisateurs
+* SRV032
+    * D:\ (DIST)
+        * Public
+        * Logiciels
+
+## Permissions NTFS
+<table>
+    <thead>
+        <tr>
+            <th></th>
+            <th>System</th>
+            <th>Createur Proprietaire</th>
+            <th>Admins du domaine</th>
+            <th>Utilisateurs du domaine</th>
+            <th>dl_Approvisionnement</th>
+            <th>dl_DirectionGenerale</th>
+            <th>dl_Developpement</th>
+            <th>dl_Finance</th>
+            <th>dl_BackOffice</th>
+            <th>dl_Comptabilite</th>
+            <th>dl_Informatique</th>
+            <th>dl_Logistique</th>
+            <th>dl_Production</th>
+            <th>dl_Vente</th>
+            <th>dl_Industrie</th>
+            <th>dl_SuisseAllemanique</th>
+            <th>dl_SuisseLatine</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>D:\</th>
+            <td></td>
+            <td></td>
+            <td>CT</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <th>D:\Profils</th>
+            <td></td>
+            <td></td>
+            <td>CT</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <th>D:\Services</th>
+            <td></td>
+            <td></td>
+            <td>CT</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <th>D:\Services\Approvisionnement</th>
+            <td></td>
+            <td></td>
+            <td>CT</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <th>D:\Services\Back-Office</th>
+            <td></td>
+            <td></td>
+            <td>CT</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <th>D:\Services\Comptabilite</th>
+            <td></td>
+            <td></td>
+            <td>CT</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <th>D:\Services\Developpement</th>
+            <td></td>
+            <td></td>
+            <td>CT</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <th>D:\Services\DirectionGenerale</th>
+            <td></td>
+            <td></td>
+            <td>CT</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <th>D:\Services\Informatique</th>
+            <td></td>
+            <td></td>
+            <td>CT</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <th>D:\Services\Logistique</th>
+            <td></td>
+            <td></td>
+            <td>CT</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <th>D:\Services\Production</th>
+            <td></td>
+            <td></td>
+            <td>CT</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <th>D:\Services\RessourcesHumaines</th>
+            <td></td>
+            <td></td>
+            <td>CT</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <th>D:\Services\Vente</th>
+            <td></td>
+            <td></td>
+            <td>CT</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <th>D:\Services\Vente\Industrie</th>
+            <td></td>
+            <td></td>
+            <td>CT</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <th>D:\Services\Vente\SuisseAllemanique</th>
+            <td></td>
+            <td></td>
+            <td>CT</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <th>D:\Services\Vente\SuisseLatine</th>
+            <td></td>
+            <td></td>
+            <td>CT</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <th>D:\Utilisateurs</th>
+            <td></td>
+            <td></td>
+            <td>CT</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
         </tr>
     </tbody>
 </table>

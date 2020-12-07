@@ -186,3 +186,18 @@ Reduction de la partition C: à 100GB
     * Mots de passes = Pa$$w0rd
     * Pas d'expiration
     * Ajout des utilisateurs dans les groupes appropriés
+    
+## Configuration des partages de fichiers
+1. SRV031
+    * Création d'une partition D: (DATA) sur l'espace restant du disque
+    * Création des dossiers selon organigramme
+    * Gestion des permissions NTFS en partant de la racine
+    * Ouverture des partages
+2. SRV032
+    * Création d'une partition D: (DIST) de 100GB
+    * Création des dossiers
+    * Gestion des permissions NTFS en partant de la racine
+    * Overture des partages
+3. Mappage des partages
+    * Profils et lecteur personnel via l'annuaire sous l'onglet profil
+    * Partages de services et partages public via GPO
