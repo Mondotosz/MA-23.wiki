@@ -504,3 +504,41 @@
         </tr>
     </tbody>
 </table>
+
+## Permissions de partage
+<table>
+    <thead>
+        <tr>
+            <th><img src="assets/share.svg" height="16"> Partages</th>
+            <th><img src="assets/groups.svg" height="16"> Admins du domaine</th>
+            <th><img src="assets/groups.svg" height="16"> Utilisateurs du domaine</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>\\SRV031\Profils$</td>
+            <td>CT</td>
+            <td>M</td>
+        </tr>
+        <tr>
+            <td>\\SRV031\Services</td>
+            <td>CT</td>
+            <td>M</td>
+        </tr>
+        <tr>
+            <td>\\SRV031\Utilisateurs$</td>
+            <td>CT</td>
+            <td>M</td>
+        </tr>
+        <tr>
+            <td>\\SRV032\Public</td>
+            <td>CT</td>
+            <td>M</td>
+        </tr>
+        <tr>
+            <td>\\SRV032\Logiciels</td>
+            <td>CT</td>
+            <td>M</td>
+        </tr>
+    </tbody>
+</table>
