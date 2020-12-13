@@ -1,3 +1,3 @@
-* [MA-23](Home.md)
-  * [Mise en service](Mise-en-service.md)
-  * [Arborescence](Arborescence.md)
+* [MA-23](/)
+  * [Mise en service](/Mise-en-service)
+  * [Arborescence](/Arborescence)
