@@ -1,52 +1,51 @@
 # Arborescence d'organisation et fichiers
 ## Arborescence de l'annuaire AD
 * Sys03.local
-    * Approvisionnement
-        * dl_Approvisionnement
-        * Jose Dorthe
-    * Direction Generale
-        * dl_DirectionGenerale
-        * Marc Muller
-    * Developpement
-        * dl_Developpement
-        * Valerie Vincent
-    * Finance
-        * dl_Finance
-        * Blaise Simon
-        * Back-Office
-            * dl_BackOffice
-            * Anne Blaser
-        * Compatibilite
-            * dl_Compatibilite
-            * Isabelle Crausaz
-        * Informatique
-            * dl_Informatique
-            * AdminIT03
-    * Logistique
-        * dl_Logistique
-        * Jean-Michel Blaser
-    * Production
-        * dl_Production
-        * Jurg Hafeli
-    * Vente
-        * dl_Vente
-        * Industrie
-            * dl_Industrie
-            * Roland Durring
-        * Suisse Allemanique
-            * dl_SuisseAllemanique
-            * Marcel Wachter
-        * Suisse Latine
-            * dl_SuisseLatine
-            * Jacques Yerly            
+    * <img src="assets/folder.svg" style="height:1em"> Approvisionnement
+        * <img src="assets/groups.svg" style="height:1em"> dl_Approvisionnement
+        * <img src="assets/user.svg" style="height:1em"> Jose Dorthe
+    * <img src="assets/folder.svg" style="height:1em"> Direction Generale
+        * <img src="assets/groups.svg" style="height:1em"> dl_DirectionGenerale
+        * <img src="assets/user.svg" style="height:1em"> Marc Muller
+    * <img src="assets/folder.svg" style="height:1em"> Developpement
+        * <img src="assets/groups.svg" style="height:1em"> dl_Developpement
+        * <img src="assets/user.svg" style="height:1em"> Valerie Vincent
+    * <img src="assets/folder.svg" style="height:1em"> Finance
+        * <img src="assets/groups.svg" style="height:1em"> dl_Finance
+        * <img src="assets/user.svg" style="height:1em"> Blaise Simon
+        * <img src="assets/folder.svg" style="height:1em"> Back-Office
+            * <img src="assets/groups.svg" style="height:1em"> dl_BackOffice
+            * <img src="assets/user.svg" style="height:1em"> Anne Blaser
+        * <img src="assets/folder.svg" style="height:1em"> Compatibilite
+            * <img src="assets/groups.svg" style="height:1em"> dl_Compatibilite
+            * <img src="assets/user.svg" style="height:1em"> Isabelle Crausaz
+        * <img src="assets/folder.svg" style="height:1em"> Informatique
+            * <img src="assets/groups.svg" style="height:1em"> dl_Informatique
+            * <img src="assets/user.svg" style="height:1em"> AdminIT03
+    * <img src="assets/folder.svg" style="height:1em"> Logistique
+        * <img src="assets/groups.svg" style="height:1em"> dl_Logistique
+        * <img src="assets/user.svg" style="height:1em"> Jean-Michel Blaser
+    * <img src="assets/folder.svg" style="height:1em"> Production
+        * <img src="assets/groups.svg" style="height:1em"> dl_Production
+        * <img src="assets/user.svg" style="height:1em"> Jurg Hafeli
+    * <img src="assets/folder.svg" style="height:1em"> Vente
+        * <img src="assets/groups.svg" style="height:1em"> dl_Vente
+        * <img src="assets/folder.svg" style="height:1em"> Industrie
+            * <img src="assets/groups.svg" style="height:1em"> dl_Industrie
+            * <img src="assets/user.svg" style="height:1em"> Roland Durring
+        * <img src="assets/folder.svg" style="height:1em"> Suisse Allemanique
+            * <img src="assets/groups.svg" style="height:1em"> dl_SuisseAllemanique
+            * <img src="assets/user.svg" style="height:1em"> Marcel Wachter
+        * <img src="assets/folder.svg" style="height:1em"> Suisse Latine
+            * <img src="assets/groups.svg" style="height:1em"> dl_SuisseLatine
+            * <img src="assets/user.svg" style="height:1em"> Jacques Yerly            
 
-//TODO:add icons
 ## Tableau des groupes
 <table>
     <thead>
         <tr>
-            <th>Groupes</th>
-            <th>Utilisateurs</th>
+            <th><img src="assets/groups.svg" style="height:1em"> Groupes</th>
+            <th><img src="assets/user.svg" style="height:1em"> Utilisateurs</th>
         </tr>
     </thead>
     <tbody>
