@@ -1,51 +1,54 @@
+
+<link rel ="stylesheet" type="text/css" href="style/style.css">
+
 # Arborescence d'organisation et fichiers
 ## Arborescence de l'annuaire AD
 * Sys03.local
-    * <img src="assets/folder.svg" style="height:1em"> Approvisionnement
-        * <img src="assets/groups.svg" style="height:1em"> dl_Approvisionnement
-        * <img src="assets/user.svg" style="height:1em"> Jose Dorthe
-    * <img src="assets/folder.svg" style="height:1em"> Direction Generale
-        * <img src="assets/groups.svg" style="height:1em"> dl_DirectionGenerale
-        * <img src="assets/user.svg" style="height:1em"> Marc Muller
-    * <img src="assets/folder.svg" style="height:1em"> Developpement
-        * <img src="assets/groups.svg" style="height:1em"> dl_Developpement
-        * <img src="assets/user.svg" style="height:1em"> Valerie Vincent
-    * <img src="assets/folder.svg" style="height:1em"> Finance
-        * <img src="assets/groups.svg" style="height:1em"> dl_Finance
-        * <img src="assets/user.svg" style="height:1em"> Blaise Simon
-        * <img src="assets/folder.svg" style="height:1em"> Back-Office
-            * <img src="assets/groups.svg" style="height:1em"> dl_BackOffice
-            * <img src="assets/user.svg" style="height:1em"> Anne Blaser
-        * <img src="assets/folder.svg" style="height:1em"> Compatibilite
-            * <img src="assets/groups.svg" style="height:1em"> dl_Compatibilite
-            * <img src="assets/user.svg" style="height:1em"> Isabelle Crausaz
-        * <img src="assets/folder.svg" style="height:1em"> Informatique
-            * <img src="assets/groups.svg" style="height:1em"> dl_Informatique
-            * <img src="assets/user.svg" style="height:1em"> AdminIT03
-    * <img src="assets/folder.svg" style="height:1em"> Logistique
-        * <img src="assets/groups.svg" style="height:1em"> dl_Logistique
-        * <img src="assets/user.svg" style="height:1em"> Jean-Michel Blaser
-    * <img src="assets/folder.svg" style="height:1em"> Production
-        * <img src="assets/groups.svg" style="height:1em"> dl_Production
-        * <img src="assets/user.svg" style="height:1em"> Jurg Hafeli
-    * <img src="assets/folder.svg" style="height:1em"> Vente
-        * <img src="assets/groups.svg" style="height:1em"> dl_Vente
-        * <img src="assets/folder.svg" style="height:1em"> Industrie
-            * <img src="assets/groups.svg" style="height:1em"> dl_Industrie
-            * <img src="assets/user.svg" style="height:1em"> Roland Durring
-        * <img src="assets/folder.svg" style="height:1em"> Suisse Allemanique
-            * <img src="assets/groups.svg" style="height:1em"> dl_SuisseAllemanique
-            * <img src="assets/user.svg" style="height:1em"> Marcel Wachter
-        * <img src="assets/folder.svg" style="height:1em"> Suisse Latine
-            * <img src="assets/groups.svg" style="height:1em"> dl_SuisseLatine
-            * <img src="assets/user.svg" style="height:1em"> Jacques Yerly            
+    * <img src="assets/folder.svg"> Approvisionnement
+        * <img src="assets/groups.svg"> dl_Approvisionnement
+        * <img src="assets/user.svg"> Jose Dorthe
+    * <img src="assets/folder.svg"> Direction Generale
+        * <img src="assets/groups.svg"> dl_DirectionGenerale
+        * <img src="assets/user.svg"> Marc Muller
+    * <img src="assets/folder.svg"> Developpement
+        * <img src="assets/groups.svg"> dl_Developpement
+        * <img src="assets/user.svg"> Valerie Vincent
+    * <img src="assets/folder.svg"> Finance
+        * <img src="assets/groups.svg"> dl_Finance
+        * <img src="assets/user.svg"> Blaise Simon
+        * <img src="assets/folder.svg"> Back-Office
+            * <img src="assets/groups.svg"> dl_BackOffice
+            * <img src="assets/user.svg"> Anne Blaser
+        * <img src="assets/folder.svg"> Compatibilite
+            * <img src="assets/groups.svg"> dl_Compatibilite
+            * <img src="assets/user.svg"> Isabelle Crausaz
+        * <img src="assets/folder.svg"> Informatique
+            * <img src="assets/groups.svg"> dl_Informatique
+            * <img src="assets/user.svg"> AdminIT03
+    * <img src="assets/folder.svg"> Logistique
+        * <img src="assets/groups.svg"> dl_Logistique
+        * <img src="assets/user.svg"> Jean-Michel Blaser
+    * <img src="assets/folder.svg"> Production
+        * <img src="assets/groups.svg"> dl_Production
+        * <img src="assets/user.svg"> Jurg Hafeli
+    * <img src="assets/folder.svg"> Vente
+        * <img src="assets/groups.svg"> dl_Vente
+        * <img src="assets/folder.svg"> Industrie
+            * <img src="assets/groups.svg"> dl_Industrie
+            * <img src="assets/user.svg"> Roland Durring
+        * <img src="assets/folder.svg"> Suisse Allemanique
+            * <img src="assets/groups.svg"> dl_SuisseAllemanique
+            * <img src="assets/user.svg"> Marcel Wachter
+        * <img src="assets/folder.svg"> Suisse Latine
+            * <img src="assets/groups.svg"> dl_SuisseLatine
+            * <img src="assets/user.svg"> Jacques Yerly            
 
 ## Tableau des groupes
 <table>
     <thead>
         <tr>
-            <th><img src="assets/groups.svg" style="height:1em"> Groupes</th>
-            <th><img src="assets/user.svg" style="height:1em"> Utilisateurs</th>
+            <th><img src="assets/groups.svg"> Groupes</th>
+            <th><img src="assets/user.svg"> Utilisateurs</th>
         </tr>
     </thead>
     <tbody>
