@@ -147,11 +147,11 @@
             <th>Admins du domaine</th>
             <th>Utilisateurs du domaine</th>
             <th>dl_Approvisionnement</th>
-            <th>dl_DirectionGenerale</th>
-            <th>dl_Developpement</th>
-            <th>dl_Finance</th>
             <th>dl_BackOffice</th>
             <th>dl_Comptabilite</th>
+            <th>dl_Developpement</th>
+            <th>dl_DirectionGenerale</th>
+            <th>dl_Finance</th>
             <th>dl_Informatique</th>
             <th>dl_Logistique</th>
             <th>dl_Production</th>
@@ -184,10 +184,10 @@
         </tr>
         <tr>
             <th>D:\Profils</th>
-            <td></td>
-            <td></td>
             <td>CT</td>
-            <td></td>
+            <td>M (subfolders and files only)</td>
+            <td>CT</td>
+            <td>List folder, Create folders (this folder only)</td>
             <td></td>
             <td></td>
             <td></td>
@@ -228,7 +228,7 @@
             <td></td>
             <td>CT</td>
             <td></td>
-            <td></td>
+            <td>M</td>
             <td></td>
             <td></td>
             <td></td>
@@ -249,7 +249,7 @@
             <td>CT</td>
             <td></td>
             <td></td>
-            <td></td>
+            <td>M</td>
             <td></td>
             <td></td>
             <td></td>
@@ -270,7 +270,7 @@
             <td></td>
             <td></td>
             <td></td>
-            <td></td>
+            <td>M</td>
             <td></td>
             <td></td>
             <td></td>
@@ -291,7 +291,7 @@
             <td></td>
             <td></td>
             <td></td>
-            <td></td>
+            <td>M</td>
             <td></td>
             <td></td>
             <td></td>
@@ -312,7 +312,7 @@
             <td></td>
             <td></td>
             <td></td>
-            <td></td>
+            <td>M</td>
             <td></td>
             <td></td>
             <td></td>
@@ -333,7 +333,7 @@
             <td></td>
             <td></td>
             <td></td>
-            <td></td>
+            <td>M</td>
             <td></td>
             <td></td>
             <td></td>
@@ -354,7 +354,7 @@
             <td></td>
             <td></td>
             <td></td>
-            <td></td>
+            <td>M</td>
             <td></td>
             <td></td>
             <td></td>
@@ -375,7 +375,7 @@
             <td></td>
             <td></td>
             <td></td>
-            <td></td>
+            <td>M</td>
             <td></td>
             <td></td>
             <td></td>
@@ -396,7 +396,7 @@
             <td></td>
             <td></td>
             <td></td>
-            <td></td>
+            <td>M</td>
             <td></td>
             <td></td>
             <td></td>
@@ -417,10 +417,10 @@
             <td></td>
             <td></td>
             <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
+            <td>M</td>
+            <td>M</td>
+            <td>M</td>
+            <td>M</td>
         </tr>
         <tr>
             <th>D:\Services\Vente\Industrie</th>
@@ -437,10 +437,10 @@
             <td></td>
             <td></td>
             <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
+            <td>M</td>
+            <td>M</td>
+            <td>M</td>
+            <td>M</td>
         </tr>
         <tr>
             <th>D:\Services\Vente\SuisseAllemanique</th>
@@ -457,10 +457,10 @@
             <td></td>
             <td></td>
             <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
+            <td>M</td>
+            <td>M</td>
+            <td>M</td>
+            <td>M</td>
         </tr>
         <tr>
             <th>D:\Services\Vente\SuisseLatine</th>
@@ -477,10 +477,10 @@
             <td></td>
             <td></td>
             <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
+            <td>M</td>
+            <td>M</td>
+            <td>M</td>
+            <td>M</td>
         </tr>
         <tr>
             <th>D:\Utilisateurs</th>
