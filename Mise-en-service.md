@@ -201,3 +201,21 @@ Reduction de la partition C: à 100GB
 3. Mappage des partages
     * Profils et lecteur personnel via l'annuaire sous l'onglet profil
     * Partages de services et partages public via GPO
+
+## Installation d'un client
+1. Installation
+   * langue : Francais
+   * Clavier : Francais (Suisse)
+   * Region : Francais (Suisse)
+   * Version : Windows 10 Enterprise
+   * Partitions : Par défaut
+     * System : 549 MB
+     * C:\ : 111.3 GB
+2. Configuration
+   * Utilisateur : Admin
+   * Mot de passe : Pa$$w0rd
+   * Nom d'hote : CLI031
+   * Verification de la configuration automatique IP
+3. Ajout au domaine
+   * Domaine : Sys03.local
+   * Tester le bon fonctionnement des utilisateurs
