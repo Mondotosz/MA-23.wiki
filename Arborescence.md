@@ -207,7 +207,7 @@
             <td></td>
             <td></td>
             <td>CT</td>
-            <td></td>
+            <td>List folder (this folder only)</td>
             <td></td>
             <td></td>
             <td></td>
@@ -418,9 +418,9 @@
             <td></td>
             <td></td>
             <td>M</td>
-            <td>M</td>
-            <td>M</td>
-            <td>M</td>
+            <td></td>
+            <td></td>
+            <td></td>
         </tr>
         <tr>
             <th>D:\Services\Vente\Industrie</th>
@@ -439,8 +439,8 @@
             <td></td>
             <td>M</td>
             <td>M</td>
-            <td>M</td>
-            <td>M</td>
+            <td></td>
+            <td></td>
         </tr>
         <tr>
             <th>D:\Services\Vente\SuisseAllemanique</th>
@@ -459,8 +459,8 @@
             <td></td>
             <td>M</td>
             <td>M</td>
-            <td>M</td>
-            <td>M</td>
+            <td></td>
+            <td></td>
         </tr>
         <tr>
             <th>D:\Services\Vente\SuisseLatine</th>
@@ -479,8 +479,8 @@
             <td></td>
             <td>M</td>
             <td>M</td>
-            <td>M</td>
-            <td>M</td>
+            <td></td>
+            <td></td>
         </tr>
         <tr>
             <th>D:\Utilisateurs</th>
