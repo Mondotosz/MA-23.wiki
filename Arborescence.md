@@ -31,6 +31,10 @@
     * <img src="assets/folder.svg" height="16"> Production
         * <img src="assets/groups.svg" height="16"> dl_Production
         * <img src="assets/user.svg" height="16"> Jurg Hafeli
+    * <img src="assets/folder.svg" height="16"> Ressources Humaines
+        * <img src="assets/groups.svg" height="16"> dl_RessourcesHumaines
+        * <img src="assets/user.svg" height="16"> Marianne Hasler
+        * <img src="assets/user.svg" height="16"> Murielle Jaton
     * <img src="assets/folder.svg" height="16"> Vente
         * <img src="assets/groups.svg" height="16"> dl_Vente
         * <img src="assets/folder.svg" height="16"> Industrie
@@ -89,6 +93,13 @@
             <td>Jurg Hafeli</td>
         </tr>
         <tr>
+            <td rowspan="2">dl_RessourcesHumaines</td>
+            <td>Marianne Hasler</td>
+        </tr>
+        <tr>
+            <td>Murielle Jaton</td>
+        </tr>
+        <tr>
             <td rowspan="3">dl_Vente</td>
             <td>dl_Industrie</td>
         </tr>
@@ -123,6 +134,7 @@
             * Compatibilite
             * Developpement
             * DirectionGenerale
+            * Finances
             * Informatique
             * Logistique
             * Production
@@ -155,6 +167,7 @@
             <th>dl_Informatique</th>
             <th>dl_Logistique</th>
             <th>dl_Production</th>
+            <th>dl_RessourcesHumaines</th>
             <th>dl_Vente</th>
             <th>dl_Industrie</th>
             <th>dl_SuisseAllemanique</th>
@@ -167,6 +180,7 @@
             <td></td>
             <td></td>
             <td>CT</td>
+            <td></td>
             <td></td>
             <td></td>
             <td></td>
@@ -201,6 +215,7 @@
             <td></td>
             <td></td>
             <td></td>
+            <td></td>
         </tr>
         <tr>
             <th>D:\Services</th>
@@ -208,6 +223,7 @@
             <td></td>
             <td>CT</td>
             <td>List folder (this folder only)</td>
+            <td></td>
             <td></td>
             <td></td>
             <td></td>
@@ -241,6 +257,7 @@
             <td></td>
             <td></td>
             <td></td>
+            <td></td>
         </tr>
         <tr>
             <th>D:\Services\Back-Office</th>
@@ -250,6 +267,7 @@
             <td></td>
             <td></td>
             <td>M</td>
+            <td></td>
             <td></td>
             <td></td>
             <td></td>
@@ -281,6 +299,7 @@
             <td></td>
             <td></td>
             <td></td>
+            <td></td>
         </tr>
         <tr>
             <th>D:\Services\Developpement</th>
@@ -292,6 +311,7 @@
             <td></td>
             <td></td>
             <td>M</td>
+            <td></td>
             <td></td>
             <td></td>
             <td></td>
@@ -321,12 +341,35 @@
             <td></td>
             <td></td>
             <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <th>D:\Services\Finances</th>
+            <td></td>
+            <td></td>
+            <td>CT</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>M</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
         </tr>
         <tr>
             <th>D:\Services\Informatique</th>
             <td></td>
             <td></td>
             <td>CT</td>
+            <td></td>
             <td></td>
             <td></td>
             <td></td>
@@ -347,6 +390,7 @@
             <td></td>
             <td></td>
             <td>CT</td>
+            <td></td>
             <td></td>
             <td></td>
             <td></td>
@@ -375,6 +419,7 @@
             <td></td>
             <td></td>
             <td></td>
+            <td></td>
             <td>M</td>
             <td></td>
             <td></td>
@@ -387,6 +432,7 @@
             <td></td>
             <td></td>
             <td>CT</td>
+            <td></td>
             <td></td>
             <td></td>
             <td></td>
@@ -417,6 +463,7 @@
             <td></td>
             <td></td>
             <td></td>
+            <td></td>
             <td>M</td>
             <td></td>
             <td></td>
@@ -427,6 +474,7 @@
             <td></td>
             <td></td>
             <td>CT</td>
+            <td></td>
             <td></td>
             <td></td>
             <td></td>
@@ -457,9 +505,10 @@
             <td></td>
             <td></td>
             <td></td>
-            <td>M</td>
+            <td></td>
             <td>M</td>
             <td></td>
+            <td>M</td>
             <td></td>
         </tr>
         <tr>
@@ -477,16 +526,60 @@
             <td></td>
             <td></td>
             <td></td>
-            <td>M</td>
+            <td></td>
             <td>M</td>
             <td></td>
             <td></td>
+            <td>M</td>
         </tr>
         <tr>
             <th>D:\Utilisateurs</th>
             <td></td>
             <td></td>
             <td>CT</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <th>D:\Logiciels</th>
+            <td></td>
+            <td></td>
+            <td>CT</td>
+            <td>LX</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <th>D:\Public</th>
+            <td></td>
+            <td></td>
+            <td>CT</td>
+            <td>M</td>
             <td></td>
             <td></td>
             <td></td>
