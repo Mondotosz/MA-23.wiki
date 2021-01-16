@@ -9,51 +9,6 @@ Un groupe de replication contient plusieurs servers et permet de synchroniser de
 
 Il est important dans notre cas de mettre en place les deux car l'utilisateur veux les mêmes fichiers peu importe leur provenance.
 
-## Mise en place d'une zone DFS
-
-- Nouvel espace de nom
-  - <table>
-      <thead>
-        <tr>
-          <th>Espace de nom</th>
-          <th>Serveur</th>
-          <th>Dossier</th>
-          <th>Type</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Logiciels</td>
-          <td>SRV032</td>
-          <td>D:\Logiciels</td>
-          <td rowspan="5">Domaine</td>
-        </tr>
-        <tr>
-          <td>Profiles$</td>
-          <td>SRV031</td>
-          <td>D:\Profiles</td>
-        </tr>
-        <tr>
-          <td>Public</td>
-          <td>SRV032</td>
-          <td>D:\Public</td>
-        </tr>
-        <tr>
-          <td>Services</td>
-          <td>SRV031</td>
-          <td>D:\Services</td>
-        </tr>
-        <tr>
-          <td>Utilisateurs$</td>
-          <td>SRV031</td>
-          <td>D:\Utilisateurs</td>
-        </tr>
-      </tbody>
-    </table>
-  - Permissions de partage et NTFS identiques au partage standard.
-    - Admins du domaine : CT
-    - Utilisateurs du domaine : M
-
 ## Mise en place d'un groupe de replication
 
 - Nouveau groupe de replication
@@ -116,3 +71,45 @@ Il est important dans notre cas de mettre en place les deux car l'utilisateur ve
         </tr>
       </tbody>
     </table>
+
+## Mise en place d'une zone DFS
+
+- Nouvel espace de nom
+  - <table>
+      <thead>
+        <tr>
+          <th>Espace de nom</th>
+          <th>Serveur</th>
+          <th>Dossier</th>
+          <th>Type</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Logiciels</td>
+          <td rowspan="5">SRV031</td>
+          <td>D:\Logiciels</td>
+          <td rowspan="5">Domaine</td>
+        </tr>
+        <tr>
+          <td>Profiles$</td>
+          <td>D:\Profiles</td>
+        </tr>
+        <tr>
+          <td>Public</td>
+          <td>D:\Public</td>
+        </tr>
+        <tr>
+          <td>Services</td>
+          <td>D:\Services</td>
+        </tr>
+        <tr>
+          <td>Utilisateurs$</td>
+          <td>D:\Utilisateurs</td>
+        </tr>
+      </tbody>
+    </table>
+  - Permissions de partage et NTFS identiques au partage standard.
+    - Admins du domaine : CT
+    - Utilisateurs du domaine : M
+  - Après avoir crée les espaces de nom, il faut rajouter les serveurs membres
